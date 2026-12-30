@@ -1,7 +1,7 @@
 {
-  "version": "1.6",
-  "versionCode": 7,
-  "apkUrl": "https://github.com/linhteteducation-cloud/kominmin-updates/releases/download/v1.6/min-min-mobile.apk",
-  "changelog": "Min Min Mobile POS v1.6: Admin/Staff passcodes, provided font throughout, form alignment fixes.",
+  "version": "1.7",
+  "versionCode": 8,
+  "apkUrl": "https://github.com/linhteteducation-cloud/kominmin-updates/releases/download/v1.7/min-min-mobile.apk",
+  "changelog": "Min Min Mobile POS v1.7: Fixed Google Sign-In with Passcode Gate, fixed all 8 local-mode errors, Yoeyar Bold font throughout, responsive form and dialog fixes.",
   "forced": false
 }
