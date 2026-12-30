@@ -1,7 +1,7 @@
 {
-  "version": "1.4",
-  "versionCode": 5,
-  "apkUrl": "https://github.com/linhteteducation-cloud/kominmin-updates/releases/download/v1.4/min-min-mobile.apk",
-  "changelog": "Min Min Mobile POS v1.4: fixed crash on launch when Firebase config is missing.",
+  "version": "1.5",
+  "versionCode": 6,
+  "apkUrl": "https://github.com/linhteteducation-cloud/kominmin-updates/releases/download/v1.5/min-min-mobile.apk",
+  "changelog": "Min Min Mobile POS v1.5: offline local mode, no Firebase login required.",
   "forced": false
 }
