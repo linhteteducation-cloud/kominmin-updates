@@ -1,7 +1,7 @@
 {
-  "version": "1.7",
-  "versionCode": 8,
-  "apkUrl": "https://github.com/linhteteducation-cloud/kominmin-updates/releases/download/v1.7/min-min-mobile.apk",
-  "changelog": "Min Min Mobile POS v1.7: Fixed Google Sign-In with Passcode Gate, fixed all 8 local-mode errors, Yoeyar Bold font throughout, responsive form and dialog fixes.",
+  "version": "1.8",
+  "versionCode": 9,
+  "apkUrl": "https://github.com/linhteteducation-cloud/kominmin-updates/releases/download/v1.8/min-min-mobile.apk",
+  "changelog": "Min Min Mobile POS v1.8: Google Login fixed with Firebase SHA-1 registered, updated google-services.json, Admin/Staff passcode gate, Yoeyar Bold font, form fixes.",
   "forced": false
 }
