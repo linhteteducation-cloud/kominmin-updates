@@ -1,0 +1,57 @@
+name: Publish release from APK URL
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: Signed APK download URL
+        required: true
+      version:
+        description: Version
+        required: true
+        default: '1.9'
+      version_code:
+        description: Version code
+        required: true
+        default: '10'
+      changelog:
+        description: Changelog
+        required: true
+        default: 'Min Min Mobile POS v1.9: Pawn form simplified - phone number, item description and IMEI1/IMEI2 fields removed; 2GB and 3GB RAM options added.'
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download APK and create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          URL: ${{ inputs.url }}
+          VERSION: ${{ inputs.version }}
+          CHANGELOG: ${{ inputs.changelog }}
+        run: |
+          file="min-min-mobile-pos-v${VERSION}.apk"
+          curl -fL "$URL" -o "$file"
+          ls -lh "$file"
+          gh release create "v${VERSION}" "$file" --title "Min Min Mobile POS v${VERSION}" --notes "$CHANGELOG"
+      - name: Update update.json
+        env:
+          VERSION: ${{ inputs.version }}
+          VERSION_CODE: ${{ inputs.version_code }}
+          CHANGELOG: ${{ inputs.changelog }}
+        run: |
+          cat > update.json <<EOF
+          {
+            "version": "${VERSION}",
+            "versionCode": ${VERSION_CODE},
+            "apkUrl": "https://github.com/linhteteducation-cloud/kominmin-updates/releases/download/v${VERSION}/min-min-mobile-pos-v${VERSION}.apk",
+            "changelog": "${CHANGELOG}",
+            "forced": false
+          }
+          EOF
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add update.json
+          git commit -m "Update update.json for v${VERSION}"
+          git push
