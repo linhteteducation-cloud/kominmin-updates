@@ -1,7 +1,7 @@
 {
-  "version": "2.0",
-  "versionCode": 11,
-  "apkUrl": "https://github.com/linhteteducation-cloud/kominmin-updates/releases/download/v2.0/min-min-mobile-pos-v2.0.apk",
-  "changelog": "Min Min Mobile POS v2.0: Simplified pawn module (phone, description, and IMEI 1/2 removed; 2 GB & 3 GB RAM added; optional Notes field), icon navigation tabs, Myanmar/English language toggle, and lime-and-black glass UI theme.",
+  "version": "2.1",
+  "versionCode": 12,
+  "apkUrl": "https://github.com/linhteteducation-cloud/kominmin-updates/releases/download/v2.1/min-min-mobile-pos-v2.1.apk",
+  "changelog": "Min Min Mobile POS v2.1: Staff attendance (present/absent by date) and separate debt/credit lists added.",
   "forced": false
 }
