@@ -1,7 +1,7 @@
 {
-  "version": "1.8",
-  "versionCode": 9,
-  "apkUrl": "https://github.com/linhteteducation-cloud/kominmin-updates/releases/download/v1.8/min-min-mobile.apk",
-  "changelog": "Min Min Mobile POS v1.8: Google Login fixed with Firebase SHA-1 registered, updated google-services.json, Admin/Staff passcode gate, Yoeyar Bold font, form fixes.",
+  "version": "2.0",
+  "versionCode": 11,
+  "apkUrl": "https://github.com/linhteteducation-cloud/kominmin-updates/releases/download/v2.0/min-min-mobile-pos-v2.0.apk",
+  "changelog": "Min Min Mobile POS v2.0: Simplified pawn module (phone, description, and IMEI 1/2 removed; 2 GB & 3 GB RAM added; optional Notes field), icon navigation tabs, Myanmar/English language toggle, and lime-and-black glass UI theme.",
   "forced": false
 }
